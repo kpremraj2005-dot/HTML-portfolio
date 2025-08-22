@@ -12,12 +12,12 @@
     <!-- Navigation Bar -->
     <header>
         <nav class="navbar">
-            <div class="logo">Maddy.dev</div>
+            <div class="logo">Maddy.BCA</div>
             <ul class="nav-links" id="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#contact">Settings</a></li>
             </ul>
             <div class="menu-toggle" id="menu-toggle">&#9776;</div>
         </nav>
@@ -85,7 +85,7 @@
 
     <!-- Footer -->
     <footer>
-        <p>&copy; 2025 Maddy.dev | Designed with ❤ by Maddy</p>
+        <p>&copy; 2025 Maddy.BCA | Designed with ❤ by Maddy</p>
     </footer>
 
 </body>
